@@ -1,0 +1,96 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header (Flexbox) */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4CAF50;
+  color: white;
+  padding: 15px 30px;
+}
+.header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.header .nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+.header .nav a:hover {
+  color: #ddd;
+}
+
+/* Main container (Grid) */
+.main-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Projects bigger, sidebar smaller */
+  gap: 20px;
+  padding: 20px;
+  min-height: 70vh;
+}
+
+/* Projects */
+.projects h2 {
+  margin-top: 0;
+}
+.project-card {
+  display: flex;
+  flex-direction: column; /* Flexbox inside card */
+  justify-content: space-between;
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card h3 {
+  margin-top: 0;
+}
+
+/* View More Button */
+.view-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 4px;
+  margin-top: 10px;
+  transition: background 0.3s, transform 0.3s;
+}
+.view-btn:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Sidebar / Info */
+.info {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

@@ -1,0 +1,115 @@
+/* Сброс стилей */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f7f7f7;
+}
+
+/* ===== Навигация ===== */
+header {
+  display: flex;                 /* Flex-контейнер */
+  justify-content: space-between; /* Лого слева, ссылки справа */
+  align-items: center;           /* По вертикали по центру */
+  padding: 10px 20px;
+  background-color: #333;
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+.logo img {
+  height: 50px;   /* размер логотипа */
+  width: auto;    /* сохраняем пропорции */
+  display: block; /* убираем лишние отступы */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;                 /* Горизонтальное меню */
+  gap: 20px;                     /* Отступы между ссылками */
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f39c12;
+}
+
+/* ===== Карточки ===== */
+.card-container {
+  display: flex;          /* Flex-контейнер для карточек */
+  gap: 20px;              /* Отступы между карточками */
+  margin-top: 30px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  flex: 1;                /* Все карточки равной ширины */
+  display: flex;
+  flex-direction: column; /* Содержимое сверху вниз */
+  justify-content: space-between;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  max-width: 60%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+}
+
+.card p {
+  flex-grow: 1;           
+  color: #555;
+}
+
+.card button {
+  background: #f39c12;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #e67e22;
+}
+
+/* Эффект наведения */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.btn {
+  display: inline-block;
+  background: #f39c12;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #e67e22;
+}
